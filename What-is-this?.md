@@ -17,3 +17,5 @@ Since OP models are currently pretty lightweight, I think mini PCs like AMD APUs
 I shall document as I experiment!
 
 https://www.juicelabs.co/blog/revolutionizing-ai-infrastructure-juice-delivers-remote-gpu-with-near-native-performance
+
+Note: I have no association with Juice, I just like fucking with their stuff
