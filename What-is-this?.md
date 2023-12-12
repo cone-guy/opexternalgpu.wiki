@@ -1,6 +1,6 @@
 comma has loose plans to use the USB-C port of the Comma 3/3X for external GPU acceleration, with ideas such as shoving a gaming laptop under a seat.
 
-I think this is neat and want to try to do it first.
+I think this is neat and want to try to do it first, or be the first community layperson to do it first.
 
 I noticed this PR today, which fixes IP over USB-C, thanks to the awesome @jakethesnake
 https://github.com/commaai/agnos-kernel-sdm845/pull/59
