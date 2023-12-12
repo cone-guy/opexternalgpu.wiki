@@ -15,3 +15,5 @@ Thank you comma for adding apt and pip to AGNOS!
 Since OP models are currently pretty lightweight, I think mini PCs like AMD APUs and Intel iGPUs could work well, of course, scaling with the target compute comma aims for. There are Nvidia 4xxx based GPU mini PCs out there.
 
 I shall document as I experiment!
+
+https://www.juicelabs.co/blog/revolutionizing-ai-infrastructure-juice-delivers-remote-gpu-with-near-native-performance
